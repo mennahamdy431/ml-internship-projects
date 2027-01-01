@@ -1,0 +1,4 @@
+model,typical_error,average_error,typical_error_pct,within_25_pct
+Always the median rent,8000,24494,55.6,24.8
+Linear Regression,4295,12600,25.9,48.6
+Random Forest,3965,11506,24.0,51.7

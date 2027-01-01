@@ -1,0 +1,13 @@
+model,test,accuracy,alarms_found,alarms_missed,false_alarms,no_alarm_correct
+Logistic Regression,Random rows,0.895,4467,121,546,1245
+Logistic Regression,Unseen recording 1,0.127,0,21816,0,3178
+Logistic Regression,Unseen recording 3,0.166,159,962,1,32
+Logistic Regression,Unseen recording 4,0.0,2,0,5742,0
+Random Forest,Random rows,1.0,4587,1,2,1789
+Random Forest,Unseen recording 1,0.127,0,21816,0,3178
+Random Forest,Unseen recording 3,0.029,0,1121,0,33
+Random Forest,Unseen recording 4,0.001,2,0,5741,1
+Neural Network,Random rows,0.999,4583,5,2,1789
+Neural Network,Unseen recording 1,0.127,0,21816,0,3178
+Neural Network,Unseen recording 3,0.029,0,1121,0,33
+Neural Network,Unseen recording 4,0.592,0,2,2339,3403
