@@ -1,6 +1,6 @@
-# Machine Learning Training Projects
+# Machine Learning Internship Projects
 
-Work from my machine learning training at Egabi Solutions.
+Work from a machine learning internship I did while at university. The projects use practice datasets, not company data.
 
 ## Smoke detection (Python, Keras)
 
